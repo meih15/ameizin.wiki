@@ -1,0 +1,29 @@
+# Frontend Routes and Components
+
++ /
+   + `Splash`
++ `/login`
+   + `SessionForm`
++ `/signup`
+   + `SessionForm`
++ `/products`
+   + `ProductIndex`
+      + `ProductIndexItem`
++ `/products/productId`
+   + `ProductShow`
+   + `ReviewIndex`
+      + `ReviewIndexItem`
++ `/cart`
+   + `CartIndex`
+     + `CartIndexItem`
++ `/categories`
+   + `CategoryIndex`
+     + `CategoryIndexItem`
++ `/reviews/new`
+   + `ReviewForm`
++ `/reviews/reviewId`
+   + `ReviewShow`
++ `/reviews/reviewId/edit`
+   + `ReviewForm`
++ `/users/userId`
+   + `ProfileComponent`
