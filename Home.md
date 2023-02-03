@@ -1,4 +1,4 @@
-Welcome to the Fullstack_Project wiki!
+Welcome to the ameizin' wiki!
 
 # Ameizin' Design Documents
 
