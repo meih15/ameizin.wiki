@@ -13,7 +13,6 @@
 | `created_at`     | datetime  | not null                  |  
 | `updated_at`     | datetime  | not null                  |
 
-+ `has_many` products
 + `has_many` reviews
 + `has_one` cart
 + index on `username, unique: true`
@@ -26,21 +25,19 @@
 | Column Name      | Data Type | Details                        |  
 |----------------  |-----------|--------------------------------|
 | `id`             | integer   | not null, primary key          |    
-| `product_name`   | string    | not null, indexed, unique      |    
+| `product_name`   | string    | not null, indexed, unique      |
+| `seller_name.    | string    | not null                       |    
 | `description`    | text      | not null                       |
 | `category`       | string    | not null                       |      
 | `product_image`  | string    | not null                       |    
 | `inventory`      | bigint    | not null                       |    
-| `price`          | float     | not null, default value: 0.00  |    
-| `seller_id`      | bigint    | not null, indexed, foreign key |   
+| `price`          | float     | not null, default value: 0.00  |       
 | `created_at`     | datetime  | not null                       |  
 | `updated_at`     | datetime  | not null                       | 
 
-+ `belongs_to` seller
 + `has_many` reviews
-+ `seller_id` references `users`
 + index on `product_name, unique: true`
-+ index on `seller_id, unique: true, foreign_key: true`
+
 
 ## `carts`
 
