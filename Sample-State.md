@@ -11,13 +11,13 @@
         8: {
             id: 8,
             name: "Tyler Chau",
-            phone_number: "7188888888"
+            phone_number: "7188888888",
             email: "tylerchau88@gmail.com",
         },
         15: {
             id: 15,
             name: "Bonnie Fan",
-            phone_number: "3472350000"
+            phone_number: "3472350000",
             email: "cowbee@yahoo.com",
         },
     },
