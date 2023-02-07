@@ -25,11 +25,9 @@
 | Column Name         | Data Type   | Details                        |  
 |----------------     |-----------  |--------------------------------|
 | `id`                | integer     | not null, primary key          |    
-| `product_name`      | string      | not null, indexed, unique      |
-| `seller_name`       | string      | not null                       |    
+| `product_name`      | string      | not null, indexed, unique      |   
 | `description`       | text        | not null                       |
-| `category_id`       | reference   | not null                       |      
-| `product_image`     | string      | not null                       |    
+| `category_id`       | reference   | not null                       |         
 | `inventory`         | bigint      | not null                       |    
 | `price`             | float       | not null, default value: 0.00  |       
 | `created_at`        | datetime    | not null                       |  
