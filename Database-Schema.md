@@ -26,7 +26,7 @@
 |----------------  |-----------|--------------------------------|
 | `id`             | integer   | not null, primary key          |    
 | `product_name`   | string    | not null, indexed, unique      |
-| `seller_name.    | string    | not null                       |    
+| `seller_name`    | string    | not null                       |    
 | `description`    | text      | not null                       |
 | `category`       | string    | not null                       |      
 | `product_image`  | string    | not null                       |    
