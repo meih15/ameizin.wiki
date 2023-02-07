@@ -22,21 +22,32 @@
 
 ## `products`
 
-| Column Name      | Data Type | Details                        |  
-|----------------  |-----------|--------------------------------|
-| `id`             | integer   | not null, primary key          |    
-| `product_name`   | string    | not null, indexed, unique      |
-| `seller_name`    | string    | not null                       |    
-| `description`    | text      | not null                       |
-| `category`       | string    | not null                       |      
-| `product_image`  | string    | not null                       |    
-| `inventory`      | bigint    | not null                       |    
-| `price`          | float     | not null, default value: 0.00  |       
-| `created_at`     | datetime  | not null                       |  
-| `updated_at`     | datetime  | not null                       | 
+| Column Name         | Data Type   | Details                        |  
+|----------------     |-----------  |--------------------------------|
+| `id`                | integer     | not null, primary key          |    
+| `product_name`      | string      | not null, indexed, unique      |
+| `seller_name`       | string      | not null                       |    
+| `description`       | text        | not null                       |
+| `category_id`       | reference   | not null                       |      
+| `product_image`     | string      | not null                       |    
+| `inventory`         | bigint      | not null                       |    
+| `price`             | float       | not null, default value: 0.00  |       
+| `created_at`        | datetime    | not null                       |  
+| `updated_at`        | datetime    | not null                       | 
 
 + `has_many` reviews
++ `has_one` category
++ `category_id` references `categories`
 + index on `product_name, unique: true`
+
+## `categories`
+
+| Column Name   | Data Type | Details                        |     
+|-------------  |-----------|--------------------------------|
+| `id`          | integer   | not null, primary key          |
+| `category_name`     | bigint    | not null, indexed, unique | 
+| `created_at`  | datetime  | not null                       |  
+| `updated_at`  | datetime  | not null                       | 
 
 
 ## `carts`
