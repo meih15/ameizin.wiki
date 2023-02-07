@@ -19,9 +19,7 @@
 ## `products`
 + `GET /api/products` - returns a list of products (filtered by params)
 + `GET /api/products/:id` - returns a single product
-+ `POST /api/products` - creates a new product
-+ `PATCH /api/products/:id` - updates a product
-+ `DELETE /api/products/:id` - deletes a product
+
 
 ## `carts`
 
