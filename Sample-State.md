@@ -5,7 +5,7 @@
         2: {
             id: 2,
             name: "Mei Huang",
-            phone_number: "6463270027"
+            phone_number: "6463270027",
             email: "mei.huang15@gmail.com",
         },
         8: {
@@ -29,7 +29,7 @@
             productImage: "http://example.com/switch.jpg",
             inventory: 150, 
             price: 349.00,
-            sellerId: 8,
+            seller_name: Nintendo,
             category: Electronics,
             
         },
@@ -40,7 +40,7 @@
             productImage: "http://example.com/grapes.jpg",
             inventory: 15, 
             price: 9.00,
-            sellerId: 15,
+            seller_name: Grocery Store,
             category: Food,
         },
         3: {
@@ -50,7 +50,7 @@
             productImage: "http://example.com/sunscreen.jpg",
             inventory: 1500, 
             price: 20.00,
-            sellerId: 2,
+            seller_name: Nature Republic,
             category: Beauty,
         },
     },
