@@ -30,7 +30,7 @@
             inventory: 150, 
             price: 349.00,
             seller_name: Nintendo,
-            category: Electronics,
+            category_id: 2,
             
         },
         2: {
@@ -41,7 +41,7 @@
             inventory: 15, 
             price: 9.00,
             seller_name: Grocery Store,
-            category: Food,
+            category_id: 1,
         },
         3: {
             id: 3,
@@ -51,7 +51,21 @@
             inventory: 1500, 
             price: 20.00,
             seller_name: Nature Republic,
-            category: Beauty,
+            category_id: 3,
+        },
+    },
+    cart: {
+        1: {
+            id: 1,
+            category_name: Food,
+        },
+        2: {
+            id: 2,
+            category_name: Electronics,
+        },
+        3: {
+            id: 3,
+            category_name: Beauty,
         },
     },
     cart: {
