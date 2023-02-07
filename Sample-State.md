@@ -70,19 +70,19 @@
     },
     cartItems: {
         1: {
-            id: 1
+            id: 1,
             cartId: 1,
             productId: 1,
             quantity: 2,
         },
         2: {
-            id: 2
+            id: 2,
             cartId: 2,
             productId: 2,
             quantity: 5,
         },
         3: {
-            id: 3
+            id: 3,
             cartId: 3,
             productId: 3,
             quantity: 20,
